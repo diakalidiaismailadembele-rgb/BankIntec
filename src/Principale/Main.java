@@ -31,11 +31,4 @@ public class Main {
     CompteEpargne CE5 =new CompteEpargne(5,20033);
     CompteSimple CS5 = new CompteSimple(5,200053);
     Personne P5 = new Personne(5,"Dembélé","Bako",9  ,"Banamba","76233790", new Date(), new Date());
-
-
-
-
-
-
-
 }
